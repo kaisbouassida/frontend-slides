@@ -378,3 +378,8 @@ This captures each slide as a screenshot and combines them into a PDF. Perfect f
 | [scripts/extract-pptx.py](scripts/extract-pptx.py) | Python script for PPT content extraction                             | Phase 4 (conversion)      |
 | [scripts/deploy.sh](scripts/deploy.sh)             | Deploy slides to Vercel for instant sharing                          | Phase 6 (sharing)         |
 | [scripts/export-pdf.sh](scripts/export-pdf.sh)     | Export slides to PDF                                                 | Phase 6 (sharing)         |
+
+## Amélioration continue
+
+- **Quand noter** : quand l'utilisateur corrige un résultat de ce skill ou change sa façon de faire, ajouter une ligne datée dans `references/retours.md` (ce qui a été corrigé, la règle à suivre ensuite).
+- **Relire** : `references/retours.md` avant chaque usage du skill.
